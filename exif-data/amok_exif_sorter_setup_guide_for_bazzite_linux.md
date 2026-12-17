@@ -1,16 +1,12 @@
 # Installing AmoK Exif Sorter on Bazzite Linux
 
-This guide covers the exact steps to install, integrate, and launch **AmoK Exif Sorter** on Bazzite Linux using its native AppImage and **Gear Lever**.
-
----
+This guide covers how to install, integrate, and launch **AmoK Exif Sorter** on Bazzite Linux using its native AppImage and **Gear Lever**.
 
 ## 1. Download the AppImage
 
 1. Go to the official download page: [https://www.amok.am/en/freeware/amok_exif_sorter/download/](https://www.amok.am/en/freeware/amok_exif_sorter/download/)
 2. Scroll down to **Linux Downloads** and download **AmoK Exif Sorter 3.31 AppImage**.
 3. If the download is a `.zip` archive, extract it first so you have the `.AppImage` file.
-
----
 
 ## 2. Install and Configure Gear Lever
 
@@ -22,8 +18,6 @@ This guide covers the exact steps to install, integrate, and launch **AmoK Exif 
 *(Optional)* Once it appears in your application menu, right-click the entry to pin it:
 * **KDE Plasma:** Choose **Pin to Task Manager** or **Add to Desktop**.
 * **GNOME:** Choose **Pin to Dash**.
-
----
 
 ## 3. Fix Silent Launch Failure (Cached ARM64 SWT Library)
 
@@ -46,8 +40,6 @@ Because that file matches the exact name SWT expects, it prevents the AppImage f
    ~/AppImages/exifsorter.appimage
    ```
    The AppImage will automatically extract the correct `x86-64` SWT libraries into `~/.swt/lib/linux/x86_64/`, and future launches from Gear Lever or your app menu will work normally.
-
----
 
 ## 4. Verify & Troubleshooting
 

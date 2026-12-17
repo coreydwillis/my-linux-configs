@@ -1,13 +1,13 @@
 ---
-title: Welcome
-description: Practical Linux and Bazzite guides, helper scripts, and dedicated tools for video editing, photography, and gaming.
+title: Home
+description: Setup guides, scripts, and small tools for Bazzite and Linux.
 ---
 
 <div class="hero">
-  <span class="hero-badge">Bazzite Linux + Content Creation + Gaming</span>
-  <h1>Linux &amp; Bazzite Setup Hub</h1>
+  <span class="hero-badge">Bazzite Linux / Video Editing / Gaming</span>
+  <h1>Linux &amp; Bazzite Configs</h1>
   <p class="hero-lead">
-    Practical, tested guides, scripts, and companion tools to make Linux (especially Bazzite) smooth for video editing, photography workflows, and PC gaming.
+    Setup notes, scripts, and small tools for running Bazzite and Linux for video editing, photo organization, and gaming.
   </p>
   <div class="hero-actions">
     <a class="btn btn-primary" href="{{ '/video-editing/davinci_resolve_studio_aac_support_on_bazzite_linux.html' | relative_url }}">DaVinci Resolve AAC Setup</a>
@@ -15,30 +15,28 @@ description: Practical Linux and Bazzite guides, helper scripts, and dedicated t
   </div>
 </div>
 
-## Start Here: Featured Bazzite Workflows
+## Common Guides
 
 <div class="card-grid">
   <a class="card" href="{{ '/video-editing/davinci_resolve_studio_aac_support_on_bazzite_linux.html' | relative_url }}">
     <h3>DaVinci Resolve Studio AAC Support</h3>
-    <p>Enable native AAC timeline playback and MP4 AAC export on Bazzite (<code>davincibox</code>) without transcoding media.</p>
+    <p>Add AAC timeline playback and MP4 AAC export on Bazzite (<code>davincibox</code>) without transcoding footage.</p>
   </a>
   <a class="card" href="{{ site.resolve_aac_site }}">
-    <h3>resolve-aac-linux (Dedicated Tool)</h3>
-    <p>Zero-dependency Python CLI with <code>doctor</code>, <code>install</code>, fast post-update <code>reapply</code>, and manual fallbacks.</p>
+    <h3>resolve-aac-linux</h3>
+    <p>Python CLI for installing, checking, and reapplying DaVinci Resolve AAC plugins across updates.</p>
   </a>
   <a class="card" href="{{ '/exif-data/amok_exif_sorter_setup_guide_for_bazzite_linux.html' | relative_url }}">
     <h3>AmoK Exif Sorter on Bazzite</h3>
-    <p>Install via AppImage and Gear Lever, including the fix for cached ARM64 SWT silent launch failures.</p>
+    <p>AppImage + Gear Lever setup, including the fix for cached ARM64 SWT silent launch failures.</p>
   </a>
   <a class="card" href="{{ '/games/tools.html' | relative_url }}">
     <h3>Gaming Tools &amp; Mod Managers</h3>
-    <p>Launchers, Proton utilities, upscaling tools, and native Linux mod managers for Bazzite and Arch.</p>
+    <p>Launchers, Proton tools, upscaling utilities, and Linux mod managers for Bazzite and Arch.</p>
   </a>
 </div>
 
----
-
-## Browse All Guides
+## All Guides
 
 ### Video Editing (DaVinci Resolve)
 * [Install DaVinci Resolve (Bazzite, Arch, Fedora)](video-editing/davinci-resolve-install.md)

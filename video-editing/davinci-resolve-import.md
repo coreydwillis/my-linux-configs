@@ -28,8 +28,6 @@ Go to **Settings -> Output -> Recording**:
 3. Set **Video Encoder** to `mpeg4` (or `prores_ks` for higher quality).
 4. Set **Audio Encoder** to `pcm_s16le`.
 
----
-
 ## Conversion Scripts (DaVinci Resolve Free / Fallback)
 
 Place the script you need in the folder containing your media, mark it executable (`chmod +x script.sh`), and run it (`./script.sh`).

@@ -12,11 +12,9 @@ It uses the upstream **[hexitnz/resolve-linux-aac-full](https://github.com/hexit
 * **`davincibox`** Distrobox container with Resolve Studio installed at `/opt/resolve` inside the container.
 * **Podman** on the Bazzite host (included with Bazzite by default).
 
----
-
 ## Option 1: Automated Setup with `resolve-aac` (Recommended)
 
-The companion **[resolve-aac-linux](https://github.com/coreydwillis/resolve-aac-linux)** CLI automates SDK extraction, Podman building, release caching, signature verification, and `davincibox` installation without waking unrelated containers.
+[resolve-aac-linux](https://github.com/coreydwillis/resolve-aac-linux) handles SDK extraction, host Podman builds, local release caching, signature checks, and `davincibox` installation without waking stopped containers.
 
 Run from your **Bazzite host terminal** (with DaVinci Resolve Studio closed):
 
@@ -49,8 +47,6 @@ You can also use the optional Bazzite `just` wrapper in [just/resolve-aac.just](
 
 * **If no signature fix exists yet:**
   Run `resolve-aac uninstall` (or follow Option 2 below) so Resolve launches cleanly without the hook while waiting for upstream signature updates.
-
----
 
 ## Option 2: Manual Build and Install (Fallback)
 
@@ -136,8 +132,6 @@ Once installed, remove the temporary SDK copy from your cache:
 ```bash
 rm -rf "$HOME/.cache/resolve-sdk"
 ```
-
----
 
 ## Verify Playback and Export
 

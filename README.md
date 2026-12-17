@@ -1,12 +1,12 @@
 # my-linux-configs
 
-> **Documentation Website:** [coreydwillis.github.io/my-linux-configs](https://coreydwillis.github.io/my-linux-configs/)
+> **Docs Website:** [coreydwillis.github.io/my-linux-configs](https://coreydwillis.github.io/my-linux-configs/)
 
-Linux and Bazzite configurations, setup guides, and helper scripts for content creation and gaming.
+Setup notes, scripts, and small tools for Bazzite and Linux across video editing, photo organization, and gaming.
 
-## Dedicated Tools
+## Tools
 
-* [resolve-aac-linux](https://github.com/coreydwillis/resolve-aac-linux) ([Docs Website](https://coreydwillis.github.io/resolve-aac-linux/)) - Zero-dependency CLI for installing, verifying, and reapplying DaVinci Resolve Studio AAC playback and export plugins on Bazzite (`davincibox`) and Linux.
+* [resolve-aac-linux](https://github.com/coreydwillis/resolve-aac-linux) ([Docs Website](https://coreydwillis.github.io/resolve-aac-linux/)): Python CLI for installing, verifying, and reapplying DaVinci Resolve Studio AAC playback and export plugins on Bazzite (`davincibox`) and Linux.
 * [Bazzite `just` recipes for `resolve-aac`](just/resolve-aac.just)
 
 ## Video Editing
@@ -37,4 +37,4 @@ Linux and Bazzite configurations, setup guides, and helper scripts for content c
 
 ## Credits
 
-Originally forked from [hugocnobre/my-linux-configs](https://github.com/hugocnobre/my-linux-configs) (MIT License) and expanded with Bazzite Linux guides, cleanup, and tools.
+Originally forked from [hugocnobre/my-linux-configs](https://github.com/hugocnobre/my-linux-configs) (MIT License) and expanded with Bazzite guides and tools.
