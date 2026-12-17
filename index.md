@@ -11,7 +11,7 @@ description: Setup guides, scripts, and small tools for Bazzite and Linux.
   </p>
   <div class="hero-actions">
     <a class="btn btn-primary" href="{{ '/video-editing/davinci_resolve_studio_aac_support_on_bazzite_linux.html' | relative_url }}">DaVinci Resolve AAC Setup</a>
-    <a class="btn btn-secondary" href="{{ site.resolve_aac_site }}">resolve-aac CLI Docs</a>
+    <a class="btn btn-secondary" href="{{ site.resolve_aac_site }}">Resolve AAC for Linux</a>
   </div>
 </div>
 
