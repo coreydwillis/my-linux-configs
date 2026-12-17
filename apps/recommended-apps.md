@@ -52,7 +52,6 @@ A practical software list for gaming, video editing, photography, writing, and d
 | **LibreOffice** | Documents, spreadsheets, presentations | Bazaar (Flathub) | `org.libreoffice.LibreOffice` |
 | **Dropbox** | Cloud file sync | Bazaar (Flathub) | `com.dropbox.Client` |
 | **1Password** | Password manager & SSH agent | `rpm-ostree` (exception) | [Setup Notes Below](#1password) |
-| **bibisco** | Novel planning and long-form writing | Distrobox or `.rpm` | [Setup Notes Below](#bibisco-and-krusader) |
 | **Cozy** | Audiobook player | Bazaar (Flathub) | `com.github.geigi.cozy` |
 | **Foliate** | eBook reader (EPUB, MOBI, Kindle) | Bazaar (Flathub) | `com.github.johnfactotum.Foliate` |
 | **OpenComic** | Comic and manga reader (CBZ, CBR, PDF) | Bazaar (Flathub) | `app.opencomic.OpenComic` |
@@ -84,7 +83,7 @@ A practical software list for gaming, video editing, photography, writing, and d
 | **Virtual Machine Manager** | KVM / QEMU virtual machines | Bazaar (Flathub) | `org.virt_manager.virt-manager` |
 | **qBittorrent** | BitTorrent client | Bazaar (Flathub) | `org.qbittorrent.qBittorrent` |
 | **Speedtest** | Internet speed test utility | Bazaar (Flathub) | `xyz.ketok.Speedtest` |
-| **Krusader** | Twin-panel file manager | `rpm-ostree` or Distrobox | [Setup Notes Below](#bibisco-and-krusader) |
+| **Krusader** | Twin-panel file manager | `rpm-ostree` or Distrobox | [Setup Notes Below](#krusader) |
 | **`gh`, `node`, `exiftool`** | CLI tools (GitHub, Node.js, EXIF) | Homebrew (`brew`) | `brew install gh node exiftool` |
 
 ## Setup Notes for Non-Flatpak and Hardware-Access Apps
@@ -153,12 +152,9 @@ Cursor is not on Flathub, so use **Gear Lever** with the official AppImage:
 2. Drag and drop the `.AppImage` into **Gear Lever** and click **Move to the app menu**.
 3. If Cursor fails to launch due to Electron sandbox restrictions on immutable desktops, add `--no-sandbox` to its launch arguments in Gear Lever.
 
-### bibisco and Krusader
+### Krusader
 
-Neither **bibisco** nor **Krusader** is currently published on Flathub:
-
-* **bibisco:** Download the Linux `.rpm` from [bibisco.com](https://bibisco.com/) and install it inside a Fedora Distrobox (recommended, then export with `distrobox-export --app bibisco`), or layer it locally with `sudo rpm-ostree install ./bibisco-*.rpm`.
-* **Krusader:** On KDE Bazzite, try **Dolphin's built-in Split View (`F3`)** first to avoid layering. If you specifically want Krusader, install it in a Fedora Distrobox or layer it with `sudo rpm-ostree install krusader`.
+Krusader is not currently published on Flathub. On KDE Bazzite, try **Dolphin's built-in Split View (`F3`)** first to avoid layering. If you specifically want Krusader, install it in a Fedora Distrobox or layer it with `sudo rpm-ostree install krusader`.
 
 ### CLI Tools via Homebrew (`brew`)
 
