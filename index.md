@@ -4,27 +4,39 @@ description: Setup guides, scripts, and small tools for Bazzite and Linux.
 ---
 
 <div class="hero">
-  <span class="hero-badge">Bazzite Linux / Video Editing / Gaming</span>
-  <h1>Linux &amp; Bazzite Configs</h1>
+  <div class="hero-header">
+    <img class="hero-icon" src="{{ '/assets/img/icon.svg' | relative_url }}" alt="Linux & Bazzite Configs icon">
+    <div>
+      <span class="hero-badge">Bazzite Linux / Video Editing / Gaming</span>
+      <h1>Linux &amp; Bazzite Configs</h1>
+    </div>
+  </div>
   <p class="hero-lead">
     Setup notes, scripts, and small tools for running Bazzite and Linux for video editing, photo organization, and gaming.
   </p>
   <div class="hero-actions">
     <a class="btn btn-primary" href="{{ '/video-editing/davinci_resolve_studio_aac_support_on_bazzite_linux.html' | relative_url }}">DaVinci Resolve AAC Setup</a>
     <a class="btn btn-secondary" href="{{ site.resolve_aac_site }}">Resolve AAC for Linux</a>
+    <a class="btn btn-secondary" href="{{ '/games/dark-corners-of-the-earth.html' | relative_url }}">Dark Corners of the Earth</a>
   </div>
 </div>
 
-## Common Guides
+## Common Guides &amp; Projects
 
 <div class="card-grid">
-  <a class="card" href="{{ '/video-editing/davinci_resolve_studio_aac_support_on_bazzite_linux.html' | relative_url }}">
-    <h3>DaVinci Resolve Studio AAC Support</h3>
-    <p>Add AAC timeline playback and MP4 AAC export on Bazzite (<code>davincibox</code>) without transcoding footage.</p>
-  </a>
   <a class="card" href="{{ site.resolve_aac_site }}">
-    <h3>resolve-aac-linux</h3>
-    <p>Python CLI for installing, checking, and reapplying DaVinci Resolve AAC plugins across updates.</p>
+    <div class="card-head">
+      <img class="card-icon" src="{{ '/assets/img/resolve-aac.svg' | relative_url }}" alt="">
+      <h3>Resolve AAC for Linux</h3>
+    </div>
+    <p>Python CLI for installing, checking, and reapplying DaVinci Resolve Studio AAC playback and export plugins on Bazzite and Linux.</p>
+  </a>
+  <a class="card" href="{{ '/games/dark-corners-of-the-earth.html' | relative_url }}">
+    <div class="card-head">
+      <img class="card-icon" src="{{ '/assets/img/dcote-launcher.svg' | relative_url }}" alt="">
+      <h3>Dark Corners of the Earth (Linux)</h3>
+    </div>
+    <p>Native Linux launcher, static recompilation runtime, and 3D Mod Studio for Call of Cthulhu: Dark Corners of the Earth.</p>
   </a>
   <a class="card" href="{{ '/exif-data/amok_exif_sorter_setup_guide_for_bazzite_linux.html' | relative_url }}">
     <h3>AmoK Exif Sorter on Bazzite</h3>
