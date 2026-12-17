@@ -52,5 +52,6 @@ description: Setup guides, scripts, and small tools for Bazzite and Linux.
 ### Gaming &amp; Desktop
 * [Gaming Tools &amp; Launchers (Bazzite &amp; Arch)](games/tools.md)
 * [Installing Game Mods on Linux (Limo, Lutris, Manual)](games/mods.md)
+* [Call of Cthulhu: Dark Corners of the Earth on Linux (Launcher, Native Recomp, Modding)](games/dark-corners-of-the-earth.md)
 * [Hyprland Recommended Dotfiles](hyprland/dotfiles.md)
 * [Arch Linux Reference Package List](packages/all-packages.md)
