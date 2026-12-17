@@ -1,6 +1,8 @@
 # Installing AmoK Exif Sorter on Bazzite Linux
 
-This guide covers how to install, integrate, and launch **AmoK Exif Sorter** on Bazzite Linux using its native AppImage and **Gear Lever**.
+**AmoK Exif Sorter** renames photos and videos using the actual date and time they were taken (from EXIF/media metadata) instead of the file's download or copy timestamp. File managers, DaVinci Resolve, and other media apps often sort imported files by when they were last downloaded or modified; embedding the real capture date and time into each filename makes chronological sorting reliable across apps.
+
+AmoK Exif Sorter is available for **Windows, macOS, and Linux**. This guide covers installing and running it on **Bazzite Linux** using its native AppImage and **Gear Lever**.
 
 ## 1. Download the AppImage
 

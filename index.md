@@ -28,7 +28,7 @@ description: Setup guides, scripts, and small tools for Bazzite and Linux.
   </a>
   <a class="card" href="{{ '/exif-data/amok_exif_sorter_setup_guide_for_bazzite_linux.html' | relative_url }}">
     <h3>AmoK Exif Sorter on Bazzite</h3>
-    <p>AppImage + Gear Lever setup, including the fix for cached ARM64 SWT silent launch failures.</p>
+    <p>Rename photos and videos using their actual capture date/time for chronological sorting in DaVinci Resolve (Windows, macOS, Linux).</p>
   </a>
   <a class="card" href="{{ '/games/tools.html' | relative_url }}">
     <h3>Gaming Tools &amp; Mod Managers</h3>
