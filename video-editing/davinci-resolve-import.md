@@ -1,107 +1,68 @@
-# Requierements
-- FFMPEG
-	- Debian: `sudo apt install ffmpeg`
-	- Fedora: `sudo dnf install ffmpeg ffmpeg-devel`
-	- Arch: `sudo pacman -S ffmpeg`
-- On Fedora you might need to install RPM fusion
+# Importing Videos Into DaVinci Resolve on Linux
 
-# OBS
-- The most simple option is to record your footage
-	- With format supported by Davinci Resolve
+> **Using DaVinci Resolve Studio?** You do **not** need to convert AAC audio files to WAV anymore. Follow [Enable AAC Playback and Export on Bazzite Linux](davinci_resolve_studio_aac_support_on_bazzite_linux.md) to play AAC audio directly on the timeline and export MP4 with AAC.
+>
+> Use the OBS recording tips and FFmpeg conversion scripts below if you are on **DaVinci Resolve Free** (which disables third-party `IOPlugins` and native H.264/H.265/AAC decoding on Linux) or want to record directly in PCM audio.
 
-Go to
-1. Settings
-2. Output
-3. Recording
+## Requirements (For Conversion Scripts)
 
-## Type Standard
-- Recording Format: MOV
-- Audio Encoder: FFMPEG PCM
-- Video Encoder
-	- Might need to change it to see different options
+Install `ffmpeg`:
 
-You can use AMD hardware enconding via VAAPI. And I'm choosing to use MKV and AAC audio because that's what has been working for me.
+* **Bazzite:** Pre-installed (or available inside Distrobox containers)
+* **Fedora:** `sudo dnf install ffmpeg ffmpeg-free` (or full `ffmpeg` via RPM Fusion)
+* **Arch:** `sudo pacman -S ffmpeg`
+* **Debian / Ubuntu:** `sudo apt install ffmpeg`
 
-I have tried PCM before and it borked my audio. So I will jsut convert the files later because it's super easy to do.
+## Recording in OBS for Smooth Editing
 
-## Type Custom Output
-1. Change "Type" to "Custom Output (FFmpeg)"
-2. Set "Container Format" to "mov"
-3. Set "Video Encoder" to "mpeg4"
-4. Set "Audio Encoder" to "pcm_s16le"
+Go to **Settings -> Output -> Recording**:
 
-# Davinci Resolve Studio
-- If using MKV and AAC audio you only need to encode the audio
-	- Create a "mkv_to_wav.sh" file or download it
-- If using MP4 footage and AAC audio you only need to encode audio
-	- Create "mp4_to_wav.sh" file or download it
-- Put scripts in a folder (for example "/Videos/Encoding")
-- Enable "run as executable"
-  - File manager properties
-  - Or use the command chmod +x filename.sh (replace the filename)
-- Execute desired script to convert inside the folder
-	 - `./mkv_to_wav.sh`
-	 - `./mp4_to_wav.sh`
+### Option A: Standard Output
+* **Recording Format:** `MOV` (or `MKV` with automatic remuxing)
+* **Audio Encoder:** `FFmpeg PCM` (uncompressed audio that works natively in Resolve Free and Studio)
+* **Video Encoder:** Select your GPU hardware encoder (VAAPI / NVENC) or software encoder.
 
-## MKV to WAV
+### Option B: Custom Output (FFmpeg)
+1. Change **Type** to `Custom Output (FFmpeg)`.
+2. Set **Container Format** to `mov`.
+3. Set **Video Encoder** to `mpeg4` (or `prores_ks` for higher quality).
+4. Set **Audio Encoder** to `pcm_s16le`.
 
-- [Download mkv_to_wav.sh](ffmpeg-scripts/mkv_to_wav.sh)
+---
 
-```sh
+## Conversion Scripts (DaVinci Resolve Free / Fallback)
+
+Place the script you need in the folder containing your media, mark it executable (`chmod +x script.sh`), and run it (`./script.sh`).
+
+### Convert MP4 to ProRes MOV + PCM Audio (DaVinci Resolve Free)
+
+* [Download `mp4_to_mov.sh`](ffmpeg-scripts/mp4_to_mov.sh)
+
+```bash
 #!/bin/bash
-
-# Loop through all .mkv files
-for i in *.mkv; do
-  # Remove the .mkv extension from the filename
-  filename="${i%.mkv}"
-
-  # Convert using ffmpeg
-  ffmpeg -i "$i" -vn -acodec pcm_s16le "${filename}.wav"
-done
-```
-
-## MP4 to WAV
-
-- [Download mp4_to_wav.sh](ffmpeg-scripts/mp4_to_wav.sh)
-
-``` sh
-#!/bin/bash
-
 for i in *.mp4; do
-  # Extract the filename without the extension
-  filename="${i%.mp4}"
-
-  # Use ffmpeg to convert the MP4 audio to WAV
-  ffmpeg -i "$i" -vn -acodec pcm_s16le "${filename}.wav"
-done
-```
-
-# Davinci Resolve
-- Easiest way is to convert to ProRes MOV and the audio to pcm
-	- Create "mp4_to_mov.sh" file or download it
-- Put script in a folder (for example "/Videos/Encoding")
-- Enable "run as executable"
-  - File manager properties
-  - Or use the command chmod +x filename.sh (replace the filename)
-- Execute the script `./mp4_to_mov.sh`
-
-- [Download mp4_to_mov.sh](ffmpeg-scripts/mp4_to_mov.sh)
-
-```sh
-#!/bin/bash
-
-# Loop through all MP4 files
-for i in *.mp4; do
-  # Skip if no MP4 files exist
   [ -e "$i" ] || continue
-
-  # Extract the filename without the extension
   filename="${i%.mp4}"
-
-  # Convert MP4 to ProRes MOV (software encoding for ProRes)
   ffmpeg -i "$i" \
     -c:v prores_ks -profile:v 3 -qscale:v 9 \
     -c:a pcm_s16le \
     "${filename}_prores.mov"
+done
+```
+
+### Extract AAC Audio to WAV (Fallback Only)
+
+Only needed if you are not using the Studio AAC decoder plugin:
+
+* [Download `mkv_to_wav.sh`](ffmpeg-scripts/mkv_to_wav.sh)
+* [Download `mp4_to_wav.sh`](ffmpeg-scripts/mp4_to_wav.sh)
+* [Download `mp4_to_wav_single.sh`](ffmpeg-scripts/mp4_to_wav_single.sh)
+
+```bash
+#!/bin/bash
+for i in *.mp4; do
+  [ -e "$i" ] || continue
+  filename="${i%.mp4}"
+  ffmpeg -i "$i" -vn -acodec pcm_s16le "${filename}.wav"
 done
 ```

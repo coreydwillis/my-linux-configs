@@ -1,6 +1,6 @@
-# Optimize_images
+# Image Optimization for Web and Blog Posts
 
-Bash script that converts and optimizes images in the current directory into Webp format using [ImageMagick](https://imagemagick.org). It resizes images proportionally to a maximum width of **1200px** and a maximum height of **800px**, while preserving smaller images as-is.
+Bash script that converts and optimizes images in the current directory into WebP format using [ImageMagick](https://imagemagick.org). It resizes images proportionally to a maximum width of **1200px** and a maximum height of **800px**, while preserving smaller images as-is.
 
 Optimized images are saved to an `optimized_images` directory.
 
@@ -25,26 +25,12 @@ Optimized images are saved to an `optimized_images` directory.
 chmod +x optimize_images.sh
 ```
 
-3. Install ImageMagick (required for magick mogrify):
+3. Install ImageMagick (required for `magick mogrify`):
 
-Arch
-
-```
-sudo pacman -S imagemagick
-```
-
-Fedora
-
-```
-sudo dnf install imagemagick
-```
-
-Debian
-
-```
-sudo apt update
-sudo apt install imagemagick
-```
+   * **Bazzite (Homebrew):** `brew install imagemagick`
+   * **Arch:** `sudo pacman -S imagemagick`
+   * **Fedora:** `sudo dnf install imagemagick`
+   * **Debian / Ubuntu:** `sudo apt update && sudo apt install imagemagick`
 
 ## Usage
 
@@ -66,11 +52,11 @@ cd /path/to/your/images
 
 ## Compression Options
 
-The script provides two modes of Webp compression:
+The script provides two modes of WebP compression:
 
 ### Option A: Lossless WebP (enabled by default)
 - Best for screenshots, logos, or icons
-- Retains 100% of original image dat
+- Retains 100% of original image data
 - Larger file sizes
 
 ### Option B: Lossy WebP

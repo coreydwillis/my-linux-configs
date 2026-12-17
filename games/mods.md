@@ -1,37 +1,38 @@
-# Mods
-  - Mods do work on linux
-    - Use wine with a windows mod manger
-    - Use a mod manager app for linux
+# Installing Game Mods on Linux
+
+Most PC game mods work cleanly on Linux either via manual file drops into the game directory or through a mod manager.
 
 ## Manual Install
-  - This will work for sure
 
-## Mod Managers
+Dropping mod files directly into the game's install directory (usually inside `~/.local/share/Steam/steamapps/common/<Game>/`) works reliably for simple mods.
 
-## Linux Compatible Mod Manager
-  - Run with Wine or Lutris
-    - [Mod Organizer 2](https://lutris.net/games/mod-organizer-2/)
-    - [Vortex](https://lutris.net/games/vortex-mod-manager/)
+## Native Linux Mod Managers
 
-### [Limo](https://github.com/limo-app/limo)
-  - General purpose mod manager
-  - Supports NexusMods API and Loot
+### Limo (Recommended)
 
-#### Flatpak
-  - https://flathub.org/apps/io.github.limo_app.limo
+General-purpose native Linux mod manager with NexusMods API and LOOT support.
 
-#### Arch AUR
+* **Repository:** [limo-app/limo](https://github.com/limo-app/limo)
+* **Flatpak (Bazzite / any distro):** [Flathub](https://flathub.org/apps/io.github.limo_app.limo)
+  ```bash
+  flatpak install flathub io.github.limo_app.limo
+  ```
+* **Arch Linux (AUR):**
+  ```bash
+  paru -S limo
+  # or development build:
+  paru -S limo-git
+  ```
 
-```
-paru -S limo
-```
+### NexusMods App
 
-or
+Official cross-platform replacement for Vortex (actively in development; check supported games before switching):
 
-```
-paru -S limo-git
-```
+* **Repository:** [Nexus-Mods/NexusMods.App](https://github.com/Nexus-Mods/NexusMods.App)
 
-### [NexusMods App](https://github.com/Nexus-Mods/NexusMods.App)
-  - Work in progress (devs only)
-  - Can't add external games
+## Windows Mod Managers via Wine / Lutris
+
+If a specific game requires a Windows-only mod manager, use the community Lutris installers:
+
+* [Mod Organizer 2 (Lutris)](https://lutris.net/games/mod-organizer-2/)
+* [Vortex Mod Manager (Lutris)](https://lutris.net/games/vortex-mod-manager/)

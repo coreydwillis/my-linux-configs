@@ -1,0 +1,35 @@
+title: my-linux-configs
+description: Bazzite and Linux setup guides, helper scripts, and curated tools for video editing, photography, and gaming.
+url: "https://coreydwillis.github.io"
+baseurl: "/my-linux-configs"
+repo_url: "https://github.com/coreydwillis/my-linux-configs"
+resolve_aac_site: "https://coreydwillis.github.io/resolve-aac-linux/"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
+  - jekyll-seo-tag
+
+relative_links:
+  enabled: true
+  collections: true
+
+titles_from_headings:
+  enabled: true
+  strip_title: false
+  collections: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - .gitignore
+  - .github/

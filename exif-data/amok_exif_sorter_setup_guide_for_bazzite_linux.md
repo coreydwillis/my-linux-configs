@@ -27,7 +27,7 @@ This guide covers the exact steps to install, integrate, and launch **AmoK Exif 
 
 ## 3. Fix Silent Launch Failure (Cached ARM64 SWT Library)
 
-No external Java setup or special Gear Lever flags are required—the AppImage bundles its own Java runtime. However, if launching from Gear Lever does nothing, check whether a mismatched **ARM `aarch64`** copy of `libswt-gtk-4967r8.so` is cached in your `~/.swt/` folder.
+No external Java setup or special Gear Lever flags are required because the AppImage bundles its own Java runtime. However, if launching from Gear Lever does nothing, check whether a mismatched **ARM `aarch64`** copy of `libswt-gtk-4967r8.so` is cached in your `~/.swt/` folder.
 
 Because that file matches the exact name SWT expects, it prevents the AppImage from extracting its own `x86-64` copy on startup.
 

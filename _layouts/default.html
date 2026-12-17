@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('site-theme');
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation">Menu</button>
+        <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      </div>
+      <div class="topbar-right">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">Theme</button>
+        <a class="gh-link" href="{{ site.repo_url }}" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Documentation navigation">
+      <nav>
+        <div class="nav-group">
+          <div class="nav-heading">Overview</div>
+          <a class="nav-link{% if page.url == '/' or page.url == '/index.html' %} active{% endif %}" href="{{ '/' | relative_url }}">Home &amp; Getting Started</a>
+          <a class="nav-link" href="{{ site.resolve_aac_site }}">resolve-aac CLI Docs</a>
+        </div>
+        <div class="nav-group">
+          <div class="nav-heading">Video Editing</div>
+          <a class="nav-link{% if page.url contains 'davinci-resolve-install' %} active{% endif %}" href="{{ '/video-editing/davinci-resolve-install.html' | relative_url }}">Install DaVinci Resolve</a>
+          <a class="nav-link{% if page.url contains 'davinci_resolve_studio_aac_support' %} active{% endif %}" href="{{ '/video-editing/davinci_resolve_studio_aac_support_on_bazzite_linux.html' | relative_url }}">AAC Support (Bazzite)</a>
+          <a class="nav-link{% if page.url contains 'davinci-resolve-export' %} active{% endif %}" href="{{ '/video-editing/davinci-resolve-export.html' | relative_url }}">Export Plugins</a>
+          <a class="nav-link{% if page.url contains 'davinci-resolve-import' %} active{% endif %}" href="{{ '/video-editing/davinci-resolve-import.html' | relative_url }}">Import &amp; OBS Scripts</a>
+        </div>
+        <div class="nav-group">
+          <div class="nav-heading">Photo &amp; Image</div>
+          <a class="nav-link{% if page.url contains 'amok_exif_sorter' %} active{% endif %}" href="{{ '/exif-data/amok_exif_sorter_setup_guide_for_bazzite_linux.html' | relative_url }}">AmoK Exif Sorter</a>
+          <a class="nav-link{% if page.url contains 'web-images' %} active{% endif %}" href="{{ '/image-editing/web-images.html' | relative_url }}">Web Image Optimizer</a>
+          <a class="nav-link{% if page.url contains 'affinity' %} active{% endif %}" href="{{ '/image-editing/affinity.html' | relative_url }}">Affinity Suite</a>
+        </div>
+        <div class="nav-group">
+          <div class="nav-heading">Gaming &amp; Desktop</div>
+          <a class="nav-link{% if page.url contains 'games/tools' %} active{% endif %}" href="{{ '/games/tools.html' | relative_url }}">Gaming Tools</a>
+          <a class="nav-link{% if page.url contains 'games/mods' %} active{% endif %}" href="{{ '/games/mods.html' | relative_url }}">Game Mods</a>
+          <a class="nav-link{% if page.url contains 'hyprland/dotfiles' %} active{% endif %}" href="{{ '/hyprland/dotfiles.html' | relative_url }}">Hyprland Dotfiles</a>
+          <a class="nav-link{% if page.url contains 'all-packages' %} active{% endif %}" href="{{ '/packages/all-packages.html' | relative_url }}">Arch Package List</a>
+        </div>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <article class="markdown-body">
+        {{ content }}
+      </article>
+      <footer class="site-footer">
+        <p>
+          {{ site.title }} (MIT License) &middot;
+          <a href="{{ site.repo_url }}" target="_blank" rel="noopener">Source on GitHub</a> &middot;
+          <a href="{{ site.resolve_aac_site }}">resolve-aac-linux</a>
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
+</body>
+</html>

@@ -1,20 +1,40 @@
 # my-linux-configs
-  - Linux configurations for content and gaming
 
-## Hyprland Setup
-  - [Hyprland Recommended Dotfiles](hyprland/dotfiles.md)
+> **Documentation Website:** [coreydwillis.github.io/my-linux-configs](https://coreydwillis.github.io/my-linux-configs/)
+
+Linux and Bazzite configurations, setup guides, and helper scripts for content creation and gaming.
+
+## Dedicated Tools
+
+* [resolve-aac-linux](https://github.com/coreydwillis/resolve-aac-linux) ([Docs Website](https://coreydwillis.github.io/resolve-aac-linux/)) - Zero-dependency CLI for installing, verifying, and reapplying DaVinci Resolve Studio AAC playback and export plugins on Bazzite (`davincibox`) and Linux.
+* [Bazzite `just` recipes for `resolve-aac`](just/resolve-aac.just)
 
 ## Video Editing
-  - [Install Davinci Resolve](video-editing/davinci-resolve-install.md)
-  - [Import videos to Davinci Resolve](video-editing/davinci-resolve-import.md)
-  - [Export Plugins for Davinci Resolve](video-editing/davinci-resolve-export.md)
 
-## Exif Data
-  - [Amok Exif Sorter Setup Guide](exif-data/amok_exif_sorter_setup_guide_for_bazzite_linux.md)
+* [Install DaVinci Resolve (Bazzite, Arch, Fedora)](video-editing/davinci-resolve-install.md)
+* [Enable AAC Playback and Export in DaVinci Resolve Studio (Bazzite Linux)](video-editing/davinci_resolve_studio_aac_support_on_bazzite_linux.md)
+* [Export Plugins for DaVinci Resolve Studio](video-editing/davinci-resolve-export.md)
+* [Import Videos and OBS Settings (Resolve Free / Fallback)](video-editing/davinci-resolve-import.md)
+
+## Photography and EXIF Data
+
+* [AmoK Exif Sorter Setup Guide (Bazzite Linux)](exif-data/amok_exif_sorter_setup_guide_for_bazzite_linux.md)
 
 ## Image Editing and Manipulation
-  - [Install Affinity Photo, Designer and Publisher](image-editing/affinity.md)
-  - [Image Optimization for Blog Posts](image-editing/web-images.md)
 
-## Games
-  - [Install Mods On Linux](games/mods.md)
+* [Image Optimization for Web and Blog Posts](image-editing/web-images.md)
+* [Running Affinity Photo, Designer, and Publisher on Linux](image-editing/affinity.md)
+
+## Gaming
+
+* [Gaming Tools and Launchers (Bazzite and Arch)](games/tools.md)
+* [Installing Game Mods on Linux](games/mods.md)
+
+## Desktop and Packages
+
+* [Hyprland Recommended Dotfiles](hyprland/dotfiles.md)
+* [Arch Linux Reference Package List](packages/all-packages.md)
+
+## Credits
+
+Originally forked from [hugocnobre/my-linux-configs](https://github.com/hugocnobre/my-linux-configs) (MIT License) and expanded with Bazzite Linux guides, cleanup, and tools.

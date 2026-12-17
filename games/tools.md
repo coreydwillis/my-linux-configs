@@ -1,37 +1,48 @@
-# Tools
-- Software to help with gaming related tasks.
+# Gaming Tools on Linux
 
-## Packages
-- All the necessary dependencies and libraries for gaming in Linux
-```
+Recommended launchers, utilities, and upscaling tools for gaming on Bazzite and Arch-based distros.
+
+## Bazzite Linux
+
+Bazzite ships with Steam, GPU drivers, Proton/Wine dependencies, and gaming optimizations pre-installed.
+
+* **Steam:** Pre-installed.
+* **Lutris:** Pre-installed (or install from **Bazaar**).
+* **Heroic Games Launcher** (Epic, GOG, Amazon Games): Install as a Flatpak from **Bazaar** or run:
+  ```bash
+  flatpak install flathub com.heroicgameslauncher.hgl
+  ```
+* **ProtonUp-Qt** (manage GE-Proton versions): Pre-installed on Bazzite or install via Bazaar (`net.davidotek.pupgui2`).
+
+## Arch / CachyOS
+
+Install the gaming meta-package (includes Steam and core 32-bit/Wine/Vulkan dependencies):
+
+```bash
 sudo pacman -S cachyos-gaming-meta
 ```
 
+### Launchers
+
+* **Steam** (already included if you installed `cachyos-gaming-meta`):
+  ```bash
+  sudo pacman -Syu steam
+  ```
+* **Heroic Games Launcher:**
+  ```bash
+  sudo pacman -S heroic-games-launcher-bin
+  ```
+* **Lutris:**
+  ```bash
+  sudo pacman -S lutris
+  ```
+
 ## Upscaling
 
-### Optitux
-- GUI to select games and install optiscaler.
-```
+### Optitux (OptiScaler GUI)
+
+GUI for selecting games and installing OptiScaler:
+
+```bash
 flatpak install ./optitux-gui.flatpak
-```
-
-## Luanchers
-
-### Steam
-- If you installed gaming-meta steam is already installed
-```
-sudo pacman -Syu steam
-```
-
-### Heroic Games Launcher
-- If you installed gaming-meta steam is already installed
-```
-sudo pacman -S heroic-games-launcher-bin
-```
-
-### Lutris
-- If you installed gaming-meta steam is already installed
-
-```
-sudo pacman -S lutris
 ```
