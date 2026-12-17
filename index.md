@@ -15,8 +15,8 @@ description: Setup guides, scripts, and small tools for Bazzite and Linux.
     Setup notes, scripts, and small tools for running Bazzite and Linux for video editing, photo organization, and gaming.
   </p>
   <div class="hero-actions">
-    <a class="btn btn-primary" href="{{ '/video-editing/davinci_resolve_studio_aac_support_on_bazzite_linux.html' | relative_url }}">DaVinci Resolve AAC Setup</a>
-    <a class="btn btn-secondary" href="{{ site.resolve_aac_site }}">Resolve AAC for Linux</a>
+    <a class="btn btn-primary" href="{{ '/apps/recommended-apps.html' | relative_url }}">Recommended Apps</a>
+    <a class="btn btn-secondary" href="{{ '/video-editing/davinci_resolve_studio_aac_support_on_bazzite_linux.html' | relative_url }}">DaVinci Resolve AAC Setup</a>
     <a class="btn btn-secondary" href="{{ '/games/dark-corners-of-the-earth.html' | relative_url }}">Dark Corners of the Earth</a>
   </div>
 </div>
@@ -62,6 +62,7 @@ description: Setup guides, scripts, and small tools for Bazzite and Linux.
 * [Running Affinity Photo, Designer, and Publisher on Linux](image-editing/affinity.md)
 
 ### Gaming &amp; Desktop
+* [Recommended Apps for Bazzite and Linux (Bazaar / Flatpak, AppImage, Homebrew, &amp; Special Setups)](apps/recommended-apps.md)
 * [Gaming Tools &amp; Launchers (Bazzite &amp; Arch)](games/tools.md)
 * [Installing Game Mods on Linux (Limo, Lutris, Manual)](games/mods.md)
 * [Call of Cthulhu: Dark Corners of the Earth on Linux (Launcher, Native Recomp, Modding)](games/dark-corners-of-the-earth.md)

@@ -4,6 +4,10 @@
 
 Setup notes, scripts, and small tools for Bazzite and Linux across video editing, photo organization, and gaming.
 
+## Getting Started and Apps
+
+* [Recommended Apps for Bazzite and Linux](apps/recommended-apps.md) (Bazaar/Flatpak picks plus setup notes for 1Password, LACT, OpenDeck, Focusrite Scarlett, Cursor, and more)
+
 ## Tools
 
 * [resolve-aac-linux](https://github.com/coreydwillis/resolve-aac-linux) ([Docs Website](https://coreydwillis.github.io/resolve-aac-linux/)): Python CLI for installing, verifying, and reapplying DaVinci Resolve Studio AAC playback and export plugins on Bazzite (`davincibox`) and Linux.
