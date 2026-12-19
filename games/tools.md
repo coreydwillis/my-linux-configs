@@ -12,6 +12,7 @@ Bazzite ships with Steam, GPU drivers, Proton/Wine dependencies, and gaming opti
   ```bash
   flatpak install flathub com.heroicgameslauncher.hgl
   ```
+* **[Nebula](https://coreydwillis.github.io/nebula-gog/)** (GOG library, cloud saves, achievements, and Steam shortcuts): Download the `.flatpak` from [Releases](https://github.com/coreydwillis/nebula-gog/releases/latest) and double-click it to install.
 * **ProtonUp-Qt** (manage GE-Proton versions): Pre-installed on Bazzite or install via Bazaar (`net.davidotek.pupgui2`).
 
 ## Arch / CachyOS

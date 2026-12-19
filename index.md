@@ -38,6 +38,20 @@ description: Setup guides, scripts, and small tools for Bazzite and Linux.
     </div>
     <p>Native Linux launcher, static recompilation runtime, and 3D Mod Studio for Call of Cthulhu: Dark Corners of the Earth.</p>
   </a>
+  <a class="card" href="{{ '/games/psychonauts.html' | relative_url }}">
+    <div class="card-head">
+      <img class="card-icon" src="{{ '/assets/img/psychonauts-launcher.svg' | relative_url }}" alt="">
+      <h3>Psychonauts (Linux)</h3>
+    </div>
+    <p>Modern display, controller, and graphics fixes plus online multiplayer for the original Psychonauts (2005) on Bazzite and Steam Deck.</p>
+  </a>
+  <a class="card" href="https://coreydwillis.github.io/nebula-gog/">
+    <div class="card-head">
+      <img class="card-icon" src="{{ '/assets/img/nebula.svg' | relative_url }}" alt="">
+      <h3>Nebula (GOG on Linux)</h3>
+    </div>
+    <p>A GOG library app for Linux and Steam Deck: install games, sync cloud saves and achievements, run Windows games with Proton, and add them to Steam.</p>
+  </a>
   <a class="card" href="{{ '/exif-data/amok_exif_sorter_setup_guide_for_bazzite_linux.html' | relative_url }}">
     <h3>AmoK Exif Sorter on Bazzite</h3>
     <p>Rename photos and videos using their actual capture date/time for chronological sorting in DaVinci Resolve (Windows, macOS, Linux).</p>
@@ -66,5 +80,7 @@ description: Setup guides, scripts, and small tools for Bazzite and Linux.
 * [Gaming Tools &amp; Launchers (Bazzite &amp; Arch)](games/tools.md)
 * [Installing Game Mods on Linux (Limo, Lutris, Manual)](games/mods.md)
 * [Call of Cthulhu: Dark Corners of the Earth on Linux (Launcher, Native Recomp, Modding)](games/dark-corners-of-the-earth.md)
+* [Psychonauts on Linux (Launcher, Online Multiplayer, Nebula)](games/psychonauts.md)
+* [Nebula: GOG Library App for Linux](https://coreydwillis.github.io/nebula-gog/)
 * [Hyprland Recommended Dotfiles](hyprland/dotfiles.md)
 * [Arch Linux Reference Package List](packages/all-packages.md)
