@@ -20,7 +20,7 @@ Tools for playing the original **Psychonauts** (2005) on Bazzite, SteamOS, and o
       <img class="card-icon" src="../assets/img/psycoopdx.svg" alt="">
       <h3>psycoopdx</h3>
     </div>
-    <p>Online multiplayer for the original Psychonauts. Play the story together with shared progress, pick from 68 characters, and try 15 party modes. Crossplay with Windows and Mac.</p>
+    <p>Online multiplayer for the original Psychonauts. Play the story together with shared progress, pick from 100 characters, and try 15 party modes. Crossplay with Windows and Mac.</p>
   </a>
   <a class="card" href="https://coreydwillis.github.io/nebula-gog/">
     <div class="card-head">
